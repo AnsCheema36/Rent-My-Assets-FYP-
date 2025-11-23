@@ -1,0 +1,25 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts",
+    "app/index.tsx",
+    "app/_layout.jsx",
+    "nativewind-env.d.ts",
+    "constants/Colors.js",
+    "components/layout/BottomTabBar.tsx",
+    "components/layout/Header.jsx",
+    "components/home/ImageCarousel.jsx",
+    "components/home/CategoryCard.jsx",
+    "components/layout/Sidebar.jsx",
+    "components/ui/OrDivider.jsx"
+  ]
+}
